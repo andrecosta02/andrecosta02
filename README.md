@@ -7,8 +7,8 @@ Cursando Sistemas de Informação (UNINASSAU), conclusão prevista em dezembro/2
 
 ## Projetos em destaque
 
-**SwitchOps** · *em validação*<br>
-Gerenciador de ambiente Protheus pelo navegador, com login individual. Reúne num só lugar o que normalmente exige acesso por RDP: operar serviços (License Server, DbAccess, AppServers), ler logs, promover RPO entre ambientes, agendar reinícios e receber alertas por e-mail ou Telegram. Produto próprio, com foco em segurança: segredos protegidos pelo DPAPI do Windows e acesso individual por usuário. Funcionalidades e requisitos definidos por mim, desenvolvido com apoio de IA (Claude). O código é privado.
+**[SwitchOps](https://github.com/andrecosta02/switchOps-showcase)** · *em validação*<br>
+Gerenciador de ambiente Protheus pelo navegador, com login individual. Reúne num só lugar o que normalmente exige acesso por RDP: operar serviços (License Server, DbAccess, AppServers), ler logs, promover RPO entre ambientes, agendar reinícios e receber alertas por e-mail ou Telegram. Produto próprio, com foco em segurança: segredos protegidos pelo DPAPI do Windows e acesso individual por usuário. Funcionalidades e requisitos definidos por mim, desenvolvido com apoio de IA (Claude). O código é privado; veja a [demonstração com telas](https://github.com/andrecosta02/switchOps-showcase).
 
 **[keyManager](https://github.com/andrecosta02/keyManager)**<br>
 Gerenciador de senhas pessoal que roda só no computador do usuário, com criptografia forte, login com Windows Hello e organização por grupos. Desenvolvido com apoio de IA (Claude).
