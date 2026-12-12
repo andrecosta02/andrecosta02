@@ -1,19 +1,19 @@
 # André Costa
 
-**Desenvolvedor de Sistemas** · Recife, PE
+**Desenvolvedor de Sistemas** · Recife, PE<br>
 Especializado em ERP TOTVS Protheus (ADVPL), com mais de 3 anos de experiência em customizações, integrações, relatórios e processamento de dados. Também construo ferramentas próprias com Node.js, React e Docker.
 
 Cursando Sistemas de Informação (UNINASSAU), conclusão prevista em dezembro/2026.
 
 ## Projetos em destaque
 
-**SwitchOps** · *em validação*
+**SwitchOps** · *em validação*<br>
 Gerenciador de ambiente Protheus pelo navegador, com login individual. Reúne num só lugar o que normalmente exige acesso por RDP: operar serviços (License Server, DbAccess, AppServers), ler logs, promover RPO entre ambientes, agendar reinícios e receber alertas por e-mail ou Telegram. Produto próprio, com foco em segurança: segredos protegidos pelo DPAPI do Windows e acesso individual por usuário. Funcionalidades e requisitos definidos por mim, desenvolvido com apoio de IA (Claude). O código é privado.
 
-**[keyManager](https://github.com/andrecosta02/keyManager)**
-Gerenciador de senhas pessoal que roda só no computador do usuário, com criptografia forte, login com Windows Hello e organização por grupos.
+**[keyManager]()**<br>
+Gerenciador de senhas pessoal que roda só no computador do usuário, com criptografia forte, login com Windows Hello e organização por grupos. Desenvolvido com apoio de IA (Claude).
 
-**[apiClientes](https://github.com/andrecosta02/apiClientes) + [frontEndClients](https://github.com/andrecosta02/frontEndClients)**
+**[apiClientes](https://github.com/andrecosta02/apiClientes) + [frontEndClients]()**<br>
 Projeto acadêmico completo: API em Node.js com MySQL (AWS RDS), rodando em Docker no EC2, e front-end em React com Bootstrap que a consome, com pipeline de deploy na AWS via GitHub Actions.
 
 ## Tecnologias
