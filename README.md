@@ -1,39 +1,46 @@
 # André Costa
 
-## Sobre Mim
+**Desenvolvedor de Sistemas** · Recife, PE
+Especializado em ERP TOTVS Protheus (ADVPL), com mais de 3 anos de experiência em customizações, integrações, relatórios e processamento de dados. Também construo ferramentas próprias com Node.js, React e Docker.
 
-Sou um estudante de Sistemas de Informação e desenvolvedor Sênior com experiência em ADVPL. Estou sempre buscando aprender e me atualizar com as melhores práticas e tecnologias do mercado.
+Cursando Sistemas de Informação (UNINASSAU), conclusão prevista em dezembro/2026.
 
-## Habilidades
+## Projetos em destaque
 
-- **Linguagens e Tecnologias:**
-  - ADVPL
-  - HTML, CSS, JavaScript
-  - Node.js
-  - Bootstrap
-  - React
-  - SQL / Banco de Dados
-  - AWS
+**SwitchOps** · *em validação*
+Gerenciador de ambiente Protheus pelo navegador, com login individual. Reúne num só lugar o que normalmente exige acesso por RDP: operar serviços (License Server, DbAccess, AppServers), ler logs, promover RPO entre ambientes, agendar reinícios e receber alertas por e-mail ou Telegram. Produto próprio, com foco em segurança: segredos protegidos pelo DPAPI do Windows e acesso individual por usuário. Funcionalidades e requisitos definidos por mim, desenvolvido com apoio de IA (Claude). O código é privado.
 
-- **Ferramentas e Outras Habilidades:**
-  - Google Workspace
-  - Suporte ao Usuário
+**[keyManager](https://github.com/andrecosta02/keyManager)**
+Gerenciador de senhas pessoal que roda só no computador do usuário, com criptografia forte, login com Windows Hello e organização por grupos.
 
-## Línguas
+**[apiClientes](https://github.com/andrecosta02/apiClientes) + [frontEndClients](https://github.com/andrecosta02/frontEndClients)**
+Projeto acadêmico completo: API em Node.js com MySQL (AWS RDS), rodando em Docker no EC2, e front-end em React com Bootstrap que a consome, com pipeline de deploy na AWS via GitHub Actions.
 
-- **Espanhol:** Básico
-- **Inglês:** Básico
+## Tecnologias
+
+**Protheus / ADVPL (dia a dia)**
+
+<img src="https://cdn.simpleicons.org/totvs/0099D8" height="22" /> **TOTVS Protheus · ADVPL**: Pontos de Entrada, ExecAuto/MsExecAuto, Jobs, TReport, FWMSPrinter, APIs REST. Módulos SIGAFIN, SIGAGFE, SIGAFAT, SIGACOM e Configurador.
+
+🗄️ **SQL Server**: JOINs, subqueries e processamentos.
+
+**Desenvolvimento**
+
+<img src="https://skillicons.dev/icons?i=nodejs,js,react,html,css,bootstrap,mysql" />
+
+Node.js · JavaScript · React · HTML · CSS · Bootstrap · MySQL
+
+**Já utilizei em projetos** (acadêmicos e pessoais)
+
+<img src="https://skillicons.dev/icons?i=docker,githubactions,aws,ubuntu" />
+
+Docker · GitHub Actions · AWS (EC2, RDS) · Linux (Ubuntu)
+
+**Idiomas:** Português (nativo) · Inglês (intermediário) · Espanhol (básico)
 
 ## Contato
 
-- **Email:** andrevgcosta02@gmail.com
-- **LinkedIn:** [André Costa](https://www.linkedin.com/in/andré-costa-6b546122a)
-- **GitHub:** [andrecosta02](https://github.com/andrecosta02)
+[LinkedIn](https://www.linkedin.com/in/andrevgcosta) · [andrevgcosta02@gmail.com](mailto:andrevgcosta02@gmail.com)
 
 ---
-
-Muito obrigado por visitar meu perfil! Sinta-se à vontade para entrar em contato para qualquer dúvida ou oportunidade.
-<!---
-andrecosta02/andrecosta02 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Gosto de transformar tarefa repetitiva em ferramenta: se dá para automatizar, eu automatizo.
